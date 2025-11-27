@@ -77,3 +77,14 @@ footer h2 span {
 footer h2 {
     line-height: 1rem;
 }
+
+spline-viewer {
+  width: 800px;
+  height: 600px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.container a #logo {
+    display: none !important;
+}

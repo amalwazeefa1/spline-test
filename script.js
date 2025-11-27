@@ -7,9 +7,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const spline = viewer.spline;
 
     // ✅ Change this to the exact object name in your scene
-    const objectName = "Object";
+    const objectName = "Wazeefa1";
 
-    const obj = spline.findObjectByName(objectName);
+    const obj = spline.findObjectByName(Wazeefa1);
 
     if (!obj) {
       console.warn("Object not found. Check the name in Spline.");
